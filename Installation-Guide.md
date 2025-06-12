@@ -196,7 +196,7 @@ If you encounter issues:
 
 1. Check the [Troubleshooting Guide](Troubleshooting)
 2. Review Claude Desktop's MCP logs
-3. [Open an issue](https://github.com/yourusername/trello-desktop-mcp/issues) with detailed error information
+3. [Open an issue](https://github.com/kocakli/trello-desktop-mcp/issues) with detailed error information
 
 ---
 
